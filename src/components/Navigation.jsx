@@ -56,19 +56,19 @@ function Navigation() {
           role="menubar"
         >
           <a href="/#about" onClick={(e) => handleHashLink(e, '#about')}>
-            About
+            Profile
           </a>
           <a href="/#skills" onClick={(e) => handleHashLink(e, '#skills')}>
-            Skills
+            Capabilities
           </a>
           <a href="/#projects" onClick={(e) => handleHashLink(e, '#projects')}>
-            Experience
+            Impact
           </a>
           <Link to="/components" onClick={closeMenu}>
-            Components
+            UI Lab
           </Link>
           <Link to="/api-test" onClick={closeMenu}>
-            API Test
+            API Lab
           </Link>
           <Link to="/resume" className="nav-cta" onClick={closeMenu}>
             Resume
@@ -80,7 +80,7 @@ function Navigation() {
           title="Toggle dark mode"
           onClick={toggleDarkMode}
         >
-          <span className="theme-icon">🌙</span>
+          <span className="theme-icon">◐</span>
         </button>
       </div>
     </nav>

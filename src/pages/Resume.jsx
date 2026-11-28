@@ -36,7 +36,7 @@ function Resume() {
           <h2>{siteConfig.title}</h2>
         </section>
         <section>
-          <h2>About Me</h2>
+          <h2>Professional summary</h2>
           <p>
             Accomplished Senior Test Engineer with over 4 years of experience in
             testing software applications, skilled in identifying defects and
@@ -135,7 +135,7 @@ function Resume() {
             <li>High School - PCM, St. Xavier's High School (CBSE), 2011</li>
           </ul>
         </section>
-        <section>
+        <section className="contact">
           <h2>Contact Me</h2>
           <div className="timeline condensed">
             <span className="line"></span>

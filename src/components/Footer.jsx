@@ -10,7 +10,7 @@ function Footer() {
       <div className="container">
         <div className="footer-content">
           <div className="footer-info">
-            <p>&copy; {currentYear} {siteConfig.name}. All rights reserved.</p>
+            <p>&copy; {currentYear} {siteConfig.name} · Quality engineering</p>
           </div>
           <div className="footer-links">
             <a href={`mailto:${siteConfig.email}`}>Email</a>
@@ -21,7 +21,7 @@ function Footer() {
             >
               Website
             </a>
-            <Link to="/resume">Resume</Link>
+            <Link to="/resume">Experience</Link>
           </div>
         </div>
       </div>

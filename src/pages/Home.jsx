@@ -145,79 +145,77 @@ function Home() {
       {/* Hero Section */}
       <section id="home" className="hero">
         <div className="hero-content">
-          <div className="hero-badge">Automation & Software Engineering</div>
-          <h1 className="hero-title">
-            Building Efficient
-            <span className="gradient-text">Testing Solutions</span>
-          </h1>
-          <p className="hero-description">
-            Senior Test Engineer passionate about automation frameworks, CI/CD
-            pipelines, and creating robust software testing strategies that
-            drive quality and efficiency.
-          </p>
-          <div className="hero-actions">
-            <Link to="/resume" className="btn btn-primary">
-              View Resume
-            </Link>
-            <Link to="/components" className="btn btn-secondary">
-              Explore Components
-            </Link>
+          <div className="hero-copy">
+            <div className="hero-badge">
+              <span className="status-pulse"></span>
+              Available for quality engineering
+            </div>
+            <h1 className="hero-title">
+              Make software
+              <span className="gradient-text">fail less often.</span>
+            </h1>
+            <p className="hero-description">
+              I design automation systems that catch defects earlier, reduce
+              release risk, and give engineering teams a faster path to confidence.
+            </p>
+            <div className="hero-actions">
+              <Link to="/resume" className="btn btn-primary">
+                Experience
+              </Link>
+              <Link to="/api-test" className="btn btn-secondary">
+                Open API lab
+              </Link>
+            </div>
+            <p className="hero-note">
+              Selenium <span>/</span> Playwright <span>/</span> API testing{' '}
+              <span>/</span> CI/CD
+            </p>
+            <div className="hero-stats">
+              <div className="stat-item">
+                <div className="stat-number">
+                  {siteConfig.stats.yearsExperience}
+                </div>
+                <div className="stat-label">Years Experience</div>
+              </div>
+              <div className="stat-item">
+                <div className="stat-number">
+                  {siteConfig.stats.testingEfficiencyGain}
+                </div>
+                <div className="stat-label">Testing Efficiency Gain</div>
+              </div>
+              <div className="stat-item">
+                <div className="stat-number">
+                  {siteConfig.stats.testCoverageIncrease}
+                </div>
+                <div className="stat-label">Test Coverage Increase</div>
+              </div>
+            </div>
           </div>
-          <p className="hero-note">
-            Building a prototype or automation demo? Remix the component library
-            to speed up your workflow while keeping the visuals on brand.
-            <Link to="/components">Browse the toolkit →</Link>
-          </p>
-          <div className="hero-stats">
-            <div className="stat-item">
-              <div className="stat-number">
-                {siteConfig.stats.yearsExperience}
+          <div className="hero-visual">
+            <div className="system-panel">
+              <div className="system-panel-header">
+                <div>
+                  <span className="system-kicker">RELEASE SIGNAL</span>
+                  <strong>Automation core</strong>
+                </div>
+                <span className="system-status">Online</span>
               </div>
-              <div className="stat-label">Years Experience</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">
-                {siteConfig.stats.testingEfficiencyGain}
+              <div className="system-readout">
+                <div className="readout-ring">
+                  <span>94</span>
+                  <small>confidence</small>
+                </div>
+                <div className="readout-list">
+                  <div><span>Regression</span><strong>Passing</strong></div>
+                  <div><span>API contract</span><strong>Stable</strong></div>
+                  <div><span>Coverage</span><strong>+50%</strong></div>
+                </div>
               </div>
-              <div className="stat-label">Testing Efficiency Gain</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">
-                {siteConfig.stats.testCoverageIncrease}
+              <div className="system-log">
+                <div><span>01</span><code>build / verify</code><b>done</b></div>
+                <div><span>02</span><code>suite / playwright</code><b>done</b></div>
+                <div><span>03</span><code>ship / evidence</code><b>ready</b></div>
               </div>
-              <div className="stat-label">Test Coverage Increase</div>
-            </div>
-          </div>
-        </div>
-        <div className="hero-visual">
-          <div className="code-block">
-            <div className="code-header">
-              <span className="code-dot"></span>
-              <span className="code-dot"></span>
-              <span className="code-dot"></span>
-              <span className="code-title">automation.test.js</span>
-            </div>
-            <div className="code-content">
-              <pre>
-                <code>
-                  <span className="code-keyword">describe</span>(
-                  <span className="code-string">'E2E Test Suite'</span>, ()
-                  =&gt; {'{'}
-                  {'\n'} <span className="code-keyword">it</span>(
-                  <span className="code-string">
-                    'should automate workflows'
-                  </span>
-                  , <span className="code-keyword">async</span> () =&gt; {'{'}
-                  {'\n'} <span className="code-keyword">await</span> page.goto(
-                  <span className="code-string">'/dashboard'</span>);
-                  {'\n'} <span className="code-keyword">await</span>{' '}
-                  expect(page).toHaveTitle(/
-                  <span className="code-string">Automation</span>/);
-                  {'\n'} {'}'});
-                  {'\n'}
-                  {'}'});
-                </code>
-              </pre>
             </div>
           </div>
         </div>
@@ -227,8 +225,8 @@ function Home() {
       <section id="about" className="about">
         <div className="container">
           <div className="section-header">
-            <span className="section-label">About Me</span>
-            <h2 className="section-title">Passionate About Automation</h2>
+            <span className="section-label">Profile</span>
+            <h2 className="section-title">Engineering confidence into every release.</h2>
           </div>
           <div
             className="about-content reveal"
@@ -236,38 +234,33 @@ function Home() {
           >
             <div className="about-text">
               <p>
-                I'm a Senior Test Engineer with over 4 years of experience
-                specializing in test automation, framework development, and
-                CI/CD implementation. My passion lies in creating efficient,
-                scalable testing solutions that reduce manual effort and
-                accelerate delivery cycles.
+                I'm Ahmad Faraz, a Senior Test Engineer working across test
+                strategy, framework architecture, API validation, and CI/CD.
+                My work turns repetitive verification into reliable release signals.
               </p>
               <p>
-                I've successfully led teams in developing automated testing
-                frameworks, resulting in significant improvements in testing
-                efficiency and coverage. My expertise spans across multiple
-                technologies including Selenium, Playwright, API testing, and
-                continuous integration pipelines, and I share those learnings
-                through a reusable component library creators can drop into
-                their own workflows.
+                I have led automation initiatives that cut manual effort by 70%,
+                expanded test coverage by 50%, and helped reduce post-release
+                defects. The goal is simple: less guesswork, stronger evidence,
+                and faster teams.
               </p>
               <div className="about-highlights">
                 <div className="highlight-item">
-                  <div className="highlight-icon">⚡</div>
+                  <div className="highlight-icon">01</div>
                   <div>
                     <h3>Performance</h3>
                     <p>70% reduction in manual testing efforts</p>
                   </div>
                 </div>
                 <div className="highlight-item">
-                  <div className="highlight-icon">🚀</div>
+                  <div className="highlight-icon">02</div>
                   <div>
                     <h3>Innovation</h3>
                     <p>Built scalable automation frameworks</p>
                   </div>
                 </div>
                 <div className="highlight-item">
-                  <div className="highlight-icon">🎯</div>
+                  <div className="highlight-icon">03</div>
                   <div>
                     <h3>Quality</h3>
                     <p>25% reduction in post-release issues</p>
@@ -283,8 +276,8 @@ function Home() {
       <section id="skills" className="skills">
         <div className="container">
           <div className="section-header">
-            <span className="section-label">Technical Expertise</span>
-            <h2 className="section-title">Skills & Technologies</h2>
+            <span className="section-label">Capabilities</span>
+            <h2 className="section-title">The systems I build and improve.</h2>
           </div>
           <div className="skills-grid">
             <div
@@ -345,8 +338,8 @@ function Home() {
       <section id="projects" className="experience">
         <div className="container">
           <div className="section-header">
-            <span className="section-label">Professional Journey</span>
-            <h2 className="section-title">Key Achievements</h2>
+            <span className="section-label">Selected impact</span>
+            <h2 className="section-title">Work that changed the release loop.</h2>
           </div>
           <div className="experience-grid">
             {experienceData.map((exp, index) => (
@@ -394,11 +387,10 @@ function Home() {
       <section className="cta">
         <div className="container">
           <div className="cta-content">
-            <h2 className="cta-title">Let's Build Something Great Together</h2>
+            <h2 className="cta-title">Have a release that needs more certainty?</h2>
             <p className="cta-description">
-              Interested in automation solutions or software engineering? Let's
-              connect and discuss how we can create efficient, scalable testing
-              strategies.
+              Send the context: where quality slows down, what keeps failing,
+              or what the team needs to automate next.
             </p>
             <div className="cta-actions">
               <Link to="/resume" className="btn btn-primary btn-large">

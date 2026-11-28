@@ -11,28 +11,32 @@ export function useParallax() {
     if (prefersReducedMotion) return;
 
     let ticking = false;
-    let lastScrollY = 0;
+    let scrollY = 0;
 
     function update() {
       layersRef.current.forEach((layer) => {
         if (!layer) return;
         const speed = parseFloat(layer.dataset.speed) || 0.05;
-        const y = lastScrollY * speed;
+        const y = scrollY * speed;
         layer.style.transform = `translate3d(0,${y}px,0)`;
       });
       ticking = false;
     }
 
-    function onScroll() {
-      lastScrollY = window.scrollY || window.pageYOffset;
+    function requestUpdate() {
       if (!ticking) {
         requestAnimationFrame(update);
         ticking = true;
       }
     }
 
-    window.addEventListener('scroll', onScroll);
-    update(); // Initial position
+    function onScroll() {
+      scrollY = window.scrollY || window.pageYOffset;
+      requestUpdate();
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    update();
 
     return () => {
       window.removeEventListener('scroll', onScroll);

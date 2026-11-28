@@ -49,7 +49,7 @@ The app will open at [http://localhost:3000](http://localhost:3000)
 npm run build
 ```
 
-This creates an optimized production build in the `build` folder.
+This creates an optimized production build in the `dist` folder.
 
 ## Project Structure
 
@@ -140,7 +140,7 @@ This project is configured for easy deployment on Netlify. See [DEPLOYMENT.md](.
 
 **Configuration:**
 - Build command: `npm run build`
-- Publish directory: `build`
+- Publish directory: `dist`
 - Node version: `18` (configured in netlify.toml)
 - SPA routing: Handled via `netlify.toml` and `public/_redirects`
 

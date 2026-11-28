@@ -80,34 +80,26 @@ function Components() {
 
           <div className="sidebar-note">
             <p>
-              Tip: combine these building blocks with automation tooling to
-              craft realistic demos for stakeholders.
+              A practical surface for testing layout, interaction, and
+              component-state behavior.
             </p>
           </div>
         </aside>
 
         <main className="components-content">
           <header className="components-hero">
-            <p className="eyebrow">Component Catalogue</p>
-            <h2>Reusable Interface Patterns</h2>
+            <p className="eyebrow">UI Laboratory</p>
+            <h2>Interface primitives for real products.</h2>
             <p>
-              A living page creators can plug into their workflow —
-              automation-ready cards, actions, forms, and copy patterns that
-              keep every demo consistent.
+              A working collection of cards, controls, states, and data surfaces
+              used to test both presentation and interaction quality.
             </p>
             <div className="creator-panel">
-              <h3>Built for creators shipping fast</h3>
+              <h3>What this lab validates</h3>
               <ul className="workflow-list">
-                <li>
-                  Pair UI tokens with test data to narrate automation insights.
-                </li>
-                <li>
-                  Drop ready-made controls into proof-of-concept dashboards.
-                </li>
-                <li>
-                  Keep stakeholders aligned with shared copy, badges, and
-                  states.
-                </li>
+                <li>Responsive layout behavior across breakpoints.</li>
+                <li>Control states across loading, success, warning, and error.</li>
+                <li>Accessible content hierarchy and input feedback.</li>
               </ul>
             </div>
           </header>

@@ -20,25 +20,50 @@
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.20.0",
-    "react-scripts": "5.0.1"
+    "react-router-dom": "^6.20.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
     "predeploy": "npm run build",
     "deploy": "echo 'Deploy to Netlify via Git push or Netlify CLI'",
     "lint": "eslint src --ext .js,.jsx --max-warnings=0"
   },
   "devDependencies": {
-    "eslint": "^8.57.0"
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.37.2",
+    "vite": "^5.4.10"
   },
   "eslintConfig": {
+    "env": {
+      "browser": true,
+      "es2021": true
+    },
     "extends": [
-      "react-app"
-    ]
+      "eslint:recommended"
+    ],
+    "parserOptions": {
+      "ecmaVersion": 2021,
+      "sourceType": "module",
+      "ecmaFeatures": {
+        "jsx": true
+      }
+    },
+    "plugins": [
+      "react"
+    ],
+    "rules": {
+      "react/jsx-uses-vars": "error",
+      "react/jsx-uses-react": "off",
+      "no-unused-vars": [
+        "error",
+        {
+          "varsIgnorePattern": "^React$"
+        }
+      ]
+    }
   },
   "browserslist": {
     "production": [

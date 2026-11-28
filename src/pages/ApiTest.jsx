@@ -75,9 +75,9 @@ function ApiTest() {
 
       if ((method === 'POST' || method === 'PUT' || method === 'PATCH') && body) {
         try {
-          options.body = JSON.parse(body);
+          JSON.parse(body);
+          options.body = body;
         } catch (e) {
-          // If not valid JSON, send as string
           options.body = body;
         }
       }

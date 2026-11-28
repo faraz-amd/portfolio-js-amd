@@ -30,7 +30,7 @@ This guide will help you deploy the React Portfolio application to Netlify.
 3. **Configure Build Settings**
    Netlify will auto-detect the settings from `netlify.toml`, but verify:
    - **Build command**: `npm run build`
-   - **Publish directory**: `build`
+   - **Publish directory**: `dist`
    - **Node version**: `18` (set in netlify.toml)
 
 4. **Deploy**
@@ -75,7 +75,7 @@ This guide will help you deploy the React Portfolio application to Netlify.
 
 2. **Deploy**
    - Go to [Netlify Drop](https://app.netlify.com/drop)
-   - Drag and drop the `build` folder
+   - Drag and drop the `dist` folder
    - Your site will be live in seconds
 
 ## Configuration Files
