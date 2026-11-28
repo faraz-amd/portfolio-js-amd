@@ -12,6 +12,7 @@ import Home from './pages/Home';
 import Resume from './pages/Resume';
 import Components from './pages/Components';
 import ApiTest from './pages/ApiTest';
+import Journey from './pages/Journey';
 import { DarkModeProvider } from './hooks/useDarkMode';
 import './App.css';
 
@@ -49,6 +50,7 @@ function AppContent() {
         <Route path="/resume" element={<Resume />} />
         <Route path="/components" element={<Components />} />
         <Route path="/api-test" element={<ApiTest />} />
+        <Route path="/journey" element={<Journey />} />
       </Routes>
       <Footer />
     </div>

@@ -70,6 +70,14 @@ function Navigation() {
           <Link to="/api-test" onClick={closeMenu}>
             API Lab
           </Link>
+          <Link
+            to="/journey"
+            className="nav-journey"
+            aria-current={location.pathname === '/journey' ? 'page' : undefined}
+            onClick={closeMenu}
+          >
+            Journey
+          </Link>
           <Link to="/resume" className="nav-cta" onClick={closeMenu}>
             Resume
           </Link>
